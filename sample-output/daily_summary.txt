@@ -1,0 +1,1 @@
+Illustrative output (not a recorded Bedrock response): A failed console login and rejected SSH traffic warrant review. The synthetic GuardDuty finding suggests investigation. Verify the IAM policy change and noncompliant bucket configuration. No confirmed compromise is established.

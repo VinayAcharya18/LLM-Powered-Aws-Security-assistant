@@ -1,0 +1,12 @@
+{
+  "Records": [
+    {
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      },
+      "sourceIPAddress": "192.0.2.10"
+    }
+  ]
+}

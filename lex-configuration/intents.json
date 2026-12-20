@@ -1,0 +1,6 @@
+{
+  "botName": "SecurityAssistantBot",
+  "intentName": "SecurityQueryIntent",
+  "fulfillment": "Lambda",
+  "note": "Manual console configuration reference, not a Lex import package"
+}

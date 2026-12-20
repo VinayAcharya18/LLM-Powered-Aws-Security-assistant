@@ -32,6 +32,3 @@ See [Manual AWS Console deployment guide](docs/deployment-guide.md).
 
 ## Contributors
 Vinay Acharya Kandala and an original project teammate (name and profile to be added with permission).
-
-## Important limitations
-This is a reconstruction, **not a verified recovery of the original 2025 source code**. It has not been deployed or verified against a live AWS account. The ingestion demonstration is manual/batch, with no continuous source integration, autonomous remediation or verified threat-detection accuracy. AI output requires human review. Never commit AWS access keys, real sensitive logs or confidential challenge materials.

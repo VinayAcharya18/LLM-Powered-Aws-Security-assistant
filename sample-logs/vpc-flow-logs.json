@@ -1,0 +1,6 @@
+{
+  "srcaddr": "192.0.2.10",
+  "dstaddr": "198.51.100.20",
+  "dstport": 22,
+  "action": "REJECT"
+}

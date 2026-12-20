@@ -1,0 +1,7 @@
+{
+  "eventSource": "iam.amazonaws.com",
+  "eventName": "AttachUserPolicy",
+  "userIdentity": {
+    "userName": "demo-user"
+  }
+}

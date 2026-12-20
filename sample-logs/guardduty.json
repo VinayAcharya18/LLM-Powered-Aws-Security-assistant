@@ -1,0 +1,5 @@
+{
+  "type": "UnauthorizedAccess:EC2/SSHBruteForce",
+  "severity": 5,
+  "description": "Synthetic finding for demonstration"
+}

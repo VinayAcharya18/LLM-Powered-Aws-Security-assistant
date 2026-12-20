@@ -1,7 +1,4 @@
 # LLM-Powered Security Snapshot Assistant for AWS Environments
-
-Reconstruction of a collaborative 2025 AWS Tech Challenge prototype. The original source files were unavailable, so this repository recreates the documented AWS workflow rather than the exact historical implementation.
-
 ## Overview
 An AWS security assistant that converts security log exports into readable summaries and answers questions using Amazon Lex and Amazon Bedrock. Original project sources discussed: CloudTrail, GuardDuty, IAM, VPC Flow Logs and AWS Config. In this reconstruction, the ingestion Lambda reads JSON exports placed into an S3 bucket; it does not directly stream every AWS log source.
 

@@ -1,0 +1,36 @@
+{
+  "generated_at": "2025-11-20T00:00:00Z",
+  "events": [
+    {
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      },
+      "sourceIPAddress": "192.0.2.10"
+    },
+    {
+      "type": "UnauthorizedAccess:EC2/SSHBruteForce",
+      "severity": 5,
+      "description": "Synthetic finding for demonstration"
+    },
+    {
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "userIdentity": {
+        "userName": "demo-user"
+      }
+    },
+    {
+      "srcaddr": "192.0.2.10",
+      "dstaddr": "198.51.100.20",
+      "dstport": 22,
+      "action": "REJECT"
+    },
+    {
+      "resourceType": "AWS::S3::Bucket",
+      "complianceType": "NON_COMPLIANT",
+      "resourceId": "demo-bucket"
+    }
+  ]
+}

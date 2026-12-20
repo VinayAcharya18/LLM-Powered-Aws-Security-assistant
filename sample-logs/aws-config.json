@@ -1,0 +1,5 @@
+{
+  "resourceType": "AWS::S3::Bucket",
+  "complianceType": "NON_COMPLIANT",
+  "resourceId": "demo-bucket"
+}
